@@ -1,9 +1,0 @@
-{
-  "id": "velocity_to_discord_webhook_plugin",
-  "name": "Velocity TO Discord Webhook Plugin",
-  "version": "67KB.v0.2-BETA-SOURCE",
-  "description": "This is THE ONLY Velocity Plugin that allows you to ONLY have webhooks sent to discord. This DOES NOT require ANY discord bots to function. MORE in the README.",
-  "url": "https://github.com/mitshani/Velocity_TO_Discord_Webhook_Plugin",
-  "authors": ["Mit Shani"],
-  "main": "com.mitshani.velocity_to_discord_webhook_plugin.InitHQ"
-}
